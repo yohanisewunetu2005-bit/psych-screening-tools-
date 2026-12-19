@@ -1,0 +1,24 @@
+{
+  "name": "የአማርኛ ሥነ-አዕምሮ ማጣሪያ (31 Scales)",
+  "short_name": "አማርኛ ማጣሪያ",
+  "description": "Offline-capable 31-scale Amharic Clinical Psychiatric Screening Suite — Developed by Dr. Yohanis Ewunetu, assisted by Gemini AI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6f6",
+  "theme_color": "#0f5c5c",
+  "lang": "am",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
